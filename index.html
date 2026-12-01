@@ -1,130 +1,393 @@
+
 <!doctype html>
 <html lang="pt-BR">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Voz da Cidade — participação cidadã e melhorias urbanas.">
+  <meta name="theme-color" content="#123f35">
+  <meta name="description" content="Voz da Cidade — plataforma independente de participação cidadã e melhorias urbanas.">
   <title>Voz da Cidade | Participação cidadã</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
   <div class="topline"></div>
+
   <header class="site-header">
-    <a class="brand" href="#" aria-label="Voz da Cidade - início">
+    <a class="brand" href="#inicio" aria-label="Voz da Cidade - início">
       <span class="brand-mark">VC</span>
-      <span><strong>VOZ DA CIDADE</strong><small>PARTICIPAÇÃO CIDADÃ</small></span>
+      <span>
+        <strong>VOZ DA CIDADE</strong>
+        <small>PARTICIPAÇÃO CIDADÃ</small>
+      </span>
     </a>
-    <nav class="main-nav">
-      <a href="#inicio">Início</a><a href="#publicacoes">Publicações</a><a href="#como-funciona">Como funciona</a>
+
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a href="#inicio">Início</a>
+      <a href="#publicacoes">Publicações</a>
+      <a href="#como-funciona">Como funciona</a>
     </nav>
+
     <div class="header-actions">
-      <button class="btn btn-outline btn-small" id="loginOpen">Entrar</button>
-      <button class="btn btn-primary btn-small" id="signupOpen">Criar conta</button>
-      <button class="btn btn-outline btn-small hidden" id="logoutBtn">Sair</button>
+      <button class="btn btn-outline btn-small" id="loginOpen" type="button">Entrar</button>
+      <button class="btn btn-primary btn-small" id="signupOpen" type="button">Criar conta</button>
+      <button class="btn btn-outline btn-small hidden" id="logoutBtn" type="button">Sair</button>
     </div>
   </header>
 
   <main>
     <section class="hero" id="inicio">
       <div class="hero-content">
-        <div class="eyebrow"><span class="eyebrow-dot"></span> UMA CIDADE MELHOR COMEÇA COM A PARTICIPAÇÃO DE TODOS</div>
-        <h1>Sua cidade.<br><span>Sua voz.</span> Sua mudança.</h1>
-        <p>Encontrou algo que precisa melhorar? Registre o problema, compartilhe com a comunidade e ajude a chamar a atenção para o que importa.</p>
-        <div class="hero-actions">
-          <button class="btn btn-light" id="reportOpen"><span>＋</span> Registrar um problema</button>
-          <a class="text-link" href="#publicacoes">Ver publicações <span>→</span></a>
+        <div class="eyebrow">
+          <span class="eyebrow-dot"></span>
+          UMA CIDADE MELHOR COMEÇA COM A PARTICIPAÇÃO DE TODOS
         </div>
-        <div class="hero-note"><span class="shield">✓</span> Um espaço colaborativo para cuidar dos espaços públicos.</div>
+
+        <h1>Sua cidade.<br><span>Sua voz.</span> Sua mudança.</h1>
+
+        <p>
+          Encontrou algo que precisa melhorar? Registre o problema,
+          compartilhe com a comunidade e ajude a chamar a atenção
+          para o que importa.
+        </p>
+
+        <div class="hero-actions">
+          <button class="btn btn-light" id="reportOpen" type="button">
+            <span>＋</span> Registrar um problema
+          </button>
+
+          <a class="text-link" href="#publicacoes">
+            Ver publicações <span>→</span>
+          </a>
+        </div>
+
+        <div class="hero-note">
+          <span class="shield">✓</span>
+          Um espaço colaborativo para cuidar dos espaços públicos.
+        </div>
       </div>
+
       <div class="hero-art" aria-hidden="true">
-        <div class="art-card art-card-back"><span class="art-icon">♧</span><b>Espaços públicos</b><small>Mais cuidado, mais qualidade de vida.</small></div>
-        <div class="art-card art-card-front"><span class="pin">⌖</span><div class="mini-lines"><i></i><i></i><i></i></div><b>Uma cidade melhor</b><small>Começa com você.</small></div>
-        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <div class="art-card art-card-back">
+          <span class="art-icon">♧</span>
+          <b>Espaços públicos</b>
+          <small>Mais cuidado, mais qualidade de vida.</small>
+        </div>
+
+        <div class="art-card art-card-front">
+          <span class="pin">⌖</span>
+          <div class="mini-lines"><i></i><i></i><i></i></div>
+          <b>Uma cidade melhor</b>
+          <small>Começa com você.</small>
+        </div>
+
+        <div class="art-orbit orbit-one"></div>
+        <div class="art-orbit orbit-two"></div>
         <div class="art-spark">✳</div>
       </div>
     </section>
 
     <section class="stats" aria-label="Resumo da comunidade">
-      <div><strong id="statPosts">—</strong><span>Problemas publicados</span></div>
-      <div><strong id="statSupport">—</strong><span>Apoios da comunidade</span></div>
-      <div><strong id="statResolved">—</strong><span>Marcados como resolvidos</span></div>
+      <div>
+        <strong id="statPosts">—</strong>
+        <span>Problemas publicados</span>
+      </div>
+
+      <div>
+        <strong id="statSupport">—</strong>
+        <span>Apoios da comunidade</span>
+      </div>
+
+      <div>
+        <strong id="statResolved">—</strong>
+        <span>Marcados como resolvidos</span>
+      </div>
     </section>
 
     <section class="section" id="publicacoes">
       <div class="section-heading">
-        <div><div class="eyebrow dark-eyebrow">ACOMPANHE A CIDADE</div><h2>O que precisa de atenção?</h2><p>Veja os registros feitos pela comunidade.</p></div>
-        <button class="btn btn-primary" id="reportOpen2">＋ Nova publicação</button>
+        <div>
+          <div class="eyebrow dark-eyebrow">ACOMPANHE A CIDADE</div>
+          <h2>O que precisa de atenção?</h2>
+          <p>Veja os registros feitos pela comunidade.</p>
+        </div>
+
+        <button class="btn btn-primary" id="reportOpen2" type="button">
+          ＋ Nova publicação
+        </button>
       </div>
+
       <div class="filters">
-        <label class="searchbox"><span>⌕</span><input id="searchInput" type="search" placeholder="Buscar por problema ou bairro..."></label>
+        <label class="searchbox">
+          <span>⌕</span>
+          <input
+            id="searchInput"
+            type="search"
+            placeholder="Buscar por problema ou bairro..."
+            aria-label="Buscar publicações"
+          >
+        </label>
+
         <select id="categoryFilter" aria-label="Filtrar por categoria">
-          <option value="">Todas as categorias</option><option>Infraestrutura</option><option>Acessibilidade</option><option>Iluminação</option><option>Limpeza urbana</option><option>Meio ambiente</option><option>Outros</option>
+          <option value="">Todas as categorias</option>
+          <option>Infraestrutura</option>
+          <option>Acessibilidade</option>
+          <option>Iluminação</option>
+          <option>Limpeza urbana</option>
+          <option>Meio ambiente</option>
+          <option>Outros</option>
         </select>
+
         <select id="statusFilter" aria-label="Filtrar por situação">
-          <option value="">Todas as situações</option><option value="open">Em aberto</option><option value="resolved">Resolvido</option>
+          <option value="">Todas as situações</option>
+          <option value="open">Em aberto</option>
+          <option value="resolved">Resolvido</option>
         </select>
       </div>
-      <div class="posts-grid" id="postsGrid">
+
+      <div class="posts-grid" id="postsGrid" aria-live="polite">
         <div class="loading-card">Carregando publicações...</div>
       </div>
-      <div class="empty-state hidden" id="emptyState"><span>⌕</span><h3>Ainda não há publicações</h3><p>Quando alguém compartilhar um problema real da cidade, ele aparecerá aqui.</p></div>
-      <div class="show-all-wrap hidden" id="showAllWrap"><button class="btn btn-outline" id="showAllBtn" type="button">Ver todas as publicações</button></div>
+
+      <div class="empty-state hidden" id="emptyState">
+        <span>⌕</span>
+        <h3>Ainda não há publicações</h3>
+        <p>Quando alguém compartilhar um problema real da cidade, ele aparecerá aqui.</p>
+      </div>
+
+      <div class="show-all-wrap hidden" id="showAllWrap">
+        <button class="btn btn-outline" id="showAllBtn" type="button">
+          Ver todas as publicações
+        </button>
+      </div>
     </section>
 
     <section class="how-section" id="como-funciona">
-      <div class="eyebrow">PARTICIPAR É SIMPLES</div><h2>Como funciona?</h2>
+      <div class="eyebrow">PARTICIPAR É SIMPLES</div>
+      <h2>Como funciona?</h2>
+
       <div class="steps">
-        <article><span class="step-number">01</span><div class="step-icon">▧</div><h3>Registre</h3><p>Tire uma foto do problema e conte o que está acontecendo.</p></article>
-        <article><span class="step-number">02</span><div class="step-icon">◎</div><h3>Compartilhe</h3><p>Informe a categoria e o bairro para ajudar a localizar a situação.</p></article>
-        <article><span class="step-number">03</span><div class="step-icon">↗</div><h3>Acompanhe</h3><p>A comunidade pode apoiar o registro e acompanhar atualizações.</p></article>
+        <article>
+          <span class="step-number">01</span>
+          <div class="step-icon">▧</div>
+          <h3>Registre</h3>
+          <p>Tire uma foto do problema e conte o que está acontecendo.</p>
+        </article>
+
+        <article>
+          <span class="step-number">02</span>
+          <div class="step-icon">◎</div>
+          <h3>Compartilhe</h3>
+          <p>Informe a categoria e o bairro para ajudar a localizar a situação.</p>
+        </article>
+
+        <article>
+          <span class="step-number">03</span>
+          <div class="step-icon">↗</div>
+          <h3>Acompanhe</h3>
+          <p>A comunidade pode apoiar o registro e acompanhar atualizações.</p>
+        </article>
       </div>
     </section>
-    <section class="callout"><div><span class="callout-mark">VC</span><h2>Uma cidade melhor é uma construção coletiva.</h2><p>Pequenas atitudes podem ajudar a transformar os espaços que compartilhamos.</p></div><button class="btn btn-light" id="reportOpen3">Quero participar →</button></section>
-  </main>
-  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">VC</span><span><strong>VOZ DA CIDADE</strong><small>PARTICIPAÇÃO CIDADÃ</small></span></a><p>Plataforma independente de participação cidadã. Não é um canal oficial da prefeitura nem substitui os canais públicos de atendimento.</p><span>© 2026 Voz da Cidade</span></footer>
 
-  <!-- Modal de autenticação -->
-  <dialog id="authDialog" class="modal">
-    <button class="modal-close" data-close="authDialog" aria-label="Fechar">×</button>
-    <div class="modal-kicker">VOZ DA CIDADE</div><h2 id="authTitle">Acesse sua conta</h2><p id="authSubtitle">Entre para publicar e apoiar melhorias.</p>
-    <form id="authForm">
-      <label id="nameWrap" class="field hidden">Nome de exibição<input id="displayName" maxlength="40" autocomplete="name" placeholder="Como quer ser chamado?"></label>
-      <label class="field">E-mail<input id="email" type="email" required autocomplete="email" placeholder="voce@email.com"></label>
-      <label class="field">Senha<input id="password" type="password" minlength="8" required autocomplete="current-password" placeholder="Mínimo de 8 caracteres"></label>
-      <button class="btn btn-primary btn-full" id="authSubmit" type="submit">Entrar</button>
-    </form>
-    <p class="switch-auth" id="authSwitch">Ainda não tem conta? <button type="button" id="switchAuth">Criar conta</button></p>
-    <p class="form-message" id="authMessage" role="status"></p>
-  </dialog>
-
-  <!-- Modal de publicação -->
-  <dialog id="reportDialog" class="modal modal-wide">
-    <button class="modal-close" data-close="reportDialog" aria-label="Fechar">×</button>
-    <div class="modal-kicker">SUA PARTICIPAÇÃO FAZ A DIFERENÇA</div><h2>Registrar um problema</h2><p>Descreva a situação com respeito e não inclua dados pessoais de terceiros.</p>
-    <form id="reportForm">
-      <label class="field">Título do problema<input id="postTitle" maxlength="75" required placeholder="Ex.: Buraco na calçada da praça"></label>
-      <div class="form-row">
-        <label class="field">Categoria<select id="postCategory" required><option value="">Selecione</option><option>Infraestrutura</option><option>Acessibilidade</option><option>Iluminação</option><option>Limpeza urbana</option><option>Meio ambiente</option><option>Outros</option></select></label>
-        <label class="field">Bairro ou região<input id="postNeighborhood" maxlength="60" required placeholder="Ex.: Centro"></label>
+    <section class="callout">
+      <div>
+        <span class="callout-mark">VC</span>
+        <h2>Uma cidade melhor é uma construção coletiva.</h2>
+        <p>Pequenas atitudes podem ajudar a transformar os espaços que compartilhamos.</p>
       </div>
-      <label class="field">Descrição<textarea id="postDescription" maxlength="700" rows="4" required placeholder="Explique o que acontece, onde fica e como isso afeta as pessoas..."></textarea><small class="field-hint">Não informe endereço residencial, telefone ou outros dados pessoais.</small></label>
-      <label class="field">Foto real do problema <input id="postPhoto" type="file" accept="image/jpeg,image/png,image/webp" required><small class="field-hint">Até 5 MB. Evite mostrar rostos, placas de veículos ou informações privadas.</small></label>
-      <div class="consent"><input id="confirmTruth" type="checkbox" required><label for="confirmTruth">Confirmo que a publicação é respeitosa, verdadeira segundo meu conhecimento e não expõe dados pessoais.</label></div>
-      <button class="btn btn-primary btn-full" id="publishBtn" type="submit">Enviar publicação para análise</button>
-      <p class="form-message" id="postMessage" role="status"></p>
+
+      <button class="btn btn-light" id="reportOpen3" type="button">
+        Quero participar →
+      </button>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#inicio">
+      <span class="brand-mark">VC</span>
+      <span>
+        <strong>VOZ DA CIDADE</strong>
+        <small>PARTICIPAÇÃO CIDADÃ</small>
+      </span>
+    </a>
+
+    <p>
+      Plataforma independente de participação cidadã.
+      Não é um canal oficial da prefeitura nem substitui os
+      canais públicos de atendimento.
+    </p>
+
+    <span>© 2026 Voz da Cidade</span>
+  </footer>
+
+  <!-- MODAL DE AUTENTICAÇÃO -->
+  <dialog id="authDialog" class="modal" aria-labelledby="authTitle">
+    <button class="modal-close" data-close="authDialog" type="button" aria-label="Fechar">×</button>
+
+    <div class="modal-kicker">VOZ DA CIDADE</div>
+    <h2 id="authTitle">Acesse sua conta</h2>
+    <p id="authSubtitle">Entre para publicar e apoiar melhorias.</p>
+
+    <form id="authForm">
+      <label id="nameWrap" class="field hidden">
+        Nome de exibição
+        <input
+          id="displayName"
+          maxlength="40"
+          autocomplete="name"
+          placeholder="Como quer ser chamado?"
+        >
+      </label>
+
+      <label class="field">
+        E-mail
+        <input
+          id="email"
+          type="email"
+          required
+          autocomplete="email"
+          placeholder="voce@email.com"
+        >
+      </label>
+
+      <label class="field">
+        Senha
+        <input
+          id="password"
+          type="password"
+          minlength="8"
+          required
+          autocomplete="current-password"
+          placeholder="Mínimo de 8 caracteres"
+        >
+      </label>
+
+      <button class="btn btn-primary btn-full" id="authSubmit" type="submit">
+        Entrar
+      </button>
+    </form>
+
+    <p class="switch-auth" id="authSwitch">
+      Ainda não tem conta?
+      <button type="button" id="switchAuth">Criar conta</button>
+    </p>
+
+    <p class="form-message" id="authMessage" role="status" aria-live="polite"></p>
+  </dialog>
+
+  <!-- MODAL DE PUBLICAÇÃO -->
+  <dialog id="reportDialog" class="modal modal-wide" aria-labelledby="reportTitle">
+    <button class="modal-close" data-close="reportDialog" type="button" aria-label="Fechar">×</button>
+
+    <div class="modal-kicker">SUA PARTICIPAÇÃO FAZ A DIFERENÇA</div>
+    <h2 id="reportTitle">Registrar um problema</h2>
+
+    <p>
+      Descreva a situação com respeito e não inclua dados pessoais de terceiros.
+      Sua publicação será analisada antes de aparecer publicamente.
+    </p>
+
+    <form id="reportForm">
+      <label class="field">
+        Título do problema
+        <input
+          id="postTitle"
+          maxlength="75"
+          required
+          placeholder="Ex.: Buraco na calçada da praça"
+        >
+      </label>
+
+      <div class="form-row">
+        <label class="field">
+          Categoria
+          <select id="postCategory" required>
+            <option value="">Selecione</option>
+            <option>Infraestrutura</option>
+            <option>Acessibilidade</option>
+            <option>Iluminação</option>
+            <option>Limpeza urbana</option>
+            <option>Meio ambiente</option>
+            <option>Outros</option>
+          </select>
+        </label>
+
+        <label class="field">
+          Bairro ou região
+          <input
+            id="postNeighborhood"
+            maxlength="60"
+            required
+            placeholder="Ex.: Centro"
+          >
+        </label>
+      </div>
+
+      <label class="field">
+        Descrição
+        <textarea
+          id="postDescription"
+          maxlength="700"
+          rows="4"
+          required
+          placeholder="Explique o que acontece, onde fica e como isso afeta as pessoas..."
+        ></textarea>
+        <small class="field-hint">
+          Não informe endereço residencial, telefone ou outros dados pessoais.
+        </small>
+      </label>
+
+      <label class="field">
+        Foto real do problema
+        <input
+          id="postPhoto"
+          type="file"
+          accept="image/jpeg,image/png,image/webp"
+          required
+        >
+        <small class="field-hint">
+          Até 5 MB. Evite mostrar rostos, placas de veículos ou informações privadas.
+        </small>
+      </label>
+
+      <div class="consent">
+        <input id="confirmTruth" type="checkbox" required>
+        <label for="confirmTruth">
+          Confirmo que a publicação é respeitosa, verdadeira segundo meu conhecimento
+          e não expõe dados pessoais.
+        </label>
+      </div>
+
+      <button class="btn btn-primary btn-full" id="publishBtn" type="submit">
+        Enviar publicação para análise
+      </button>
+
+      <p class="form-message" id="postMessage" role="status" aria-live="polite"></p>
     </form>
   </dialog>
 
-  <dialog id="adminDialog" class="modal modal-wide">
-    <button class="modal-close" data-close="adminDialog" aria-label="Fechar">×</button>
-    <div class="modal-kicker">PAINEL DE MODERAÇÃO</div><h2>Revisar publicações</h2><p>Somente contas autorizadas como administradoras podem acessar este painel.</p>
+  <!-- PAINEL DE MODERAÇÃO -->
+  <dialog id="adminDialog" class="modal modal-wide" aria-labelledby="adminTitle">
+    <button class="modal-close" data-close="adminDialog" type="button" aria-label="Fechar">×</button>
+
+    <div class="modal-kicker">PAINEL DE MODERAÇÃO</div>
+    <h2 id="adminTitle">Revisar publicações</h2>
+    <p>Somente contas autorizadas como administradoras podem acessar este painel.</p>
+
     <div id="adminList" class="admin-list"></div>
   </dialog>
-  <button class="admin-fab hidden" id="adminOpen" title="Painel de moderação">⚙</button>
-  <div class="toast" id="toast" role="status"></div>
+
+  <button class="admin-fab hidden" id="adminOpen" type="button" title="Painel de moderação" aria-label="Abrir painel de moderação">⚙</button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- CONFIGURAÇÃO E BIBLIOTECA DO SUPABASE -->
   <script src="config.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script src="app.js"></script>
